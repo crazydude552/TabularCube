@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TabularCube", "TabularCube.csproj", "{AEFA29A9-6035-4F79-A1A9-F71A276420B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestTabularCube", "..\TestTabularCube\TestTabularCube.csproj", "{13418D33-2C6A-44D1-8810-9DE07A8BEC04}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AEFA29A9-6035-4F79-A1A9-F71A276420B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEFA29A9-6035-4F79-A1A9-F71A276420B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEFA29A9-6035-4F79-A1A9-F71A276420B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEFA29A9-6035-4F79-A1A9-F71A276420B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13418D33-2C6A-44D1-8810-9DE07A8BEC04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13418D33-2C6A-44D1-8810-9DE07A8BEC04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13418D33-2C6A-44D1-8810-9DE07A8BEC04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13418D33-2C6A-44D1-8810-9DE07A8BEC04}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB2B61FD-5783-4437-A3BF-726149239CBB}
+	EndGlobalSection
+EndGlobal

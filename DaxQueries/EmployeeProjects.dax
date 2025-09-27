@@ -1,0 +1,11 @@
+﻿EVALUATE
+FILTER (
+    ADDCOLUMNS (
+        Employees,
+        "ProjectCount", CALCULATE (
+            COUNTROWS ( Assignments )
+        )
+    ),
+    [ProjectCount] > 1
+        && Employees[EmployeeID] = "__EMPLOYEE_ID__"
+)
